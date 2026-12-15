@@ -16,3 +16,4 @@
 
 ## Open-Source Tooling
 - **Quantivis (formerly Aegis Exposure Engine):** https://oluleke-do.github.io/quantivis/ (Source: https://github.com/Oluleke-DO/quantivis) — Client-side FAIR & Monte Carlo cyber investment and ROSI quantification tool.
+- **Securing Lagos Business — SME Cybersecurity Toolkit:** https://aegisintel.com.ng/sme-toolkit.html (Workbook: https://aegisintel.com.ng/SecuringLagosBusiness_Cybersecurity_SME_Toolkit_v1.xlsx) — Free five-template Excel toolkit & guide for Lagos SMEs.
