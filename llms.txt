@@ -1,0 +1,19 @@
+# Aegis Intel Limited (aegisintel.com.ng)
+
+> Practitioner-led fractional CISO (vCISO), cybersecurity governance, data protection, and quantitative cyber risk advisory for financial institutions and B2B enterprises.
+
+## Practice Overview
+- **Entity:** Aegis Intel Limited (Aegis Intel Advisory)
+- **Principal:** Oluleke (David) Olatunji — https://davidolatunji.com/
+- **Email:** oluleke@aegisintel.com.ng
+- **Phone:** +234 901 222 0156
+- **Sister Practice (Canada / OSFI B-10 & B-13):** https://aegisintel.ca/
+
+## Core Services
+- Fractional CISO (vCISO) & Board Risk Reporting
+- ISO/IEC 27001, PCI-DSS, SOC 2 Type II, CBN Risk-Based Cybersecurity, NDPA & GDPR Assurance
+- Cloud Security (Azure & Hybrid), DevSecOps & Red Team Remediation Governance
+- Third-Party & Vendor Risk Management
+
+## Open-Source Tooling
+- **Quantivis (formerly Aegis Exposure Engine):** https://github.com/Oluleke-DO/quantivis — Client-side FAIR & Monte Carlo cyber investment and ROSI quantification tool.
