@@ -15,4 +15,4 @@
 - Third-Party & Vendor Risk Management
 
 ## Open-Source Tooling
-- **Quantivis (formerly Aegis Exposure Engine):** https://github.com/Oluleke-DO/quantivis — Client-side FAIR & Monte Carlo cyber investment and ROSI quantification tool.
+- **Quantivis (formerly Aegis Exposure Engine):** https://oluleke-do.github.io/quantivis/ (Source: https://github.com/Oluleke-DO/quantivis) — Client-side FAIR & Monte Carlo cyber investment and ROSI quantification tool.
