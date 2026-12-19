@@ -48,15 +48,16 @@
 
   <style>
     :root {
-      --bg: #07111d;
-      --bg-elevated: #0c1b2e;
-      --bg-card: rgba(16, 36, 61, 0.55);
-      --border: rgba(201, 162, 77, 0.22);
-      --border-subtle: rgba(255, 255, 255, 0.08);
-      --text: #eef2f6;
-      --text-muted: #9fb0c4;
-      --gold: #d4af5a;
-      --gold-dim: rgba(212, 175, 90, 0.12);
+      --bg: #FAF9F6;
+      --bg-elevated: #F3F1EC;
+      --bg-card: #FFFFFF;
+      --border: rgba(19, 46, 75, 0.22);
+      --border-subtle: #E2E8F0;
+      --text: #0F172A;
+      --text-muted: #475569;
+      --gold: #8A6D3B;
+      --gold-dim: rgba(138, 109, 59, 0.08);
+      --navy-accent: #132E4B;
       --max-w: 1100px;
       --prose-w: 820px;
     }
@@ -78,7 +79,7 @@
       top: 0;
       z-index: 40;
       backdrop-filter: blur(14px);
-      background: rgba(7, 17, 29, 0.85);
+      background: rgba(250, 249, 246, 0.92);
       border-bottom: 1px solid var(--border-subtle);
     }
     .nav-inner {
@@ -93,7 +94,7 @@
     .brand span { color: var(--gold); }
     .nav-links { display: flex; gap: 1.5rem; list-style: none; font-size: 0.88rem; color: var(--text-muted); align-items: center; }
     .nav-links a:hover { color: var(--text); }
-    .nav-cta { border: 1px solid var(--border); color: var(--gold) !important; padding: 0.45rem 0.9rem; border-radius: 6px; }
+    .nav-cta { border: 1px solid var(--border); color: var(--navy-accent) !important; padding: 0.45rem 0.9rem; border-radius: 6px; font-weight: 500; }
 
     /* Article Container */
     .page {
@@ -154,8 +155,8 @@
 
     .actions { display: flex; flex-wrap: wrap; gap: 0.85rem; margin-top: 1.5rem; }
     .btn-primary {
-      background: var(--gold);
-      color: #07111d;
+      background: var(--navy-accent);
+      color: #FFFFFF;
       font-weight: 600;
       padding: 0.8rem 1.35rem;
       border-radius: 6px;
@@ -164,15 +165,16 @@
       align-items: center;
       gap: 0.4rem;
     }
-    .btn-primary:hover { filter: brightness(1.08); }
+    .btn-primary:hover { filter: brightness(1.12); }
     .btn-ghost {
+      background: #FFFFFF;
       border: 1px solid var(--border-subtle);
       padding: 0.8rem 1.35rem;
       border-radius: 6px;
       font-size: 0.9rem;
       color: var(--text);
     }
-    .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+    .btn-ghost:hover { border-color: var(--navy-accent); color: var(--navy-accent); }
 
     /* Prose */
     .body-copy p {
@@ -387,7 +389,7 @@
 
   <main class="page">
     <div class="masthead">
-      <div class="eyebrow">// Cybersecurity · Lagos SME Series</div>
+      <div class="eyebrow">Cybersecurity · Lagos SME Series</div>
       <h1>Your business is a target.<br><em>Here is how to stop acting like it isn't.</em></h1>
       <p class="masthead-deck">
         A practical, zero-budget cybersecurity toolkit for Lagos SMEs—aligned to the Lagos State Cybersecurity Guidelines and built for businesses that cannot wait for a breach to take security seriously.
@@ -428,7 +430,7 @@
         </div>
       </div>
 
-      <div class="section-rule"><span class="section-rule-label">// The Lagos State Framework</span><span class="section-rule-line"></span></div>
+      <div class="section-rule"><span class="section-rule-label">The Lagos State Framework</span><span class="section-rule-line"></span></div>
 
       <p>The Lagos State Cybersecurity Guidelines were developed under the leadership of the Ministry of Innovation, Science and Technology — led by Commissioner Tubosun Alake — and shaped by the Lagos State Cybersecurity Advisory Council, chaired by Prof. Fene Osakwe. The framework is explicit about its intent: these are <strong>not regulatory mandates</strong>. They are practical tools, designed to empower stakeholders with context-specific guidance that complements existing national law.</p>
 
@@ -440,18 +442,18 @@
 
       <p>That aspiration only becomes real when the thousands of SMEs that form the backbone of Lagos commerce — the logistics operators, the fintechs, the trading companies, the professional service firms — actually implement the controls that protect them and their customers. Government can publish the guidelines. It cannot do the work inside your business for you.</p>
 
-      <div class="section-rule"><span class="section-rule-label">// Why This Moment Is Different</span><span class="section-rule-line"></span></div>
+      <div class="section-rule"><span class="section-rule-label">Why This Moment Is Different</span><span class="section-rule-line"></span></div>
 
       <p>April 2026 has delivered three incidents that should concern every Lagos business owner, regardless of sector or size. The NDPC announced an investigation into an alleged data breach involving Remita and Sterling Bank — infrastructure that touches millions of Nigerian payment flows. The Corporate Affairs Commission confirmed unauthorised access to its systems — meaning sensitive company registration data for virtually every formal business in Nigeria may have been exposed. And separately, Q1 2025 closed with over 119,000 recorded breach incidents across the country.</p>
 
       <p>These are not abstract enterprise risks. The CAC breach is your business. Remita processes payments your suppliers and staff depend on. The threat landscape is not coming — it is already here.</p>
 
       <div class="callout">
-        <div class="callout-label">// Legal Obligation</div>
+        <div class="callout-label">Legal Obligation</div>
         <p>Under the Nigeria Data Protection Act 2023, any organisation that processes personal data — including customer names, phone numbers, email addresses, or payment details — must notify the NDPC within <strong>72 hours</strong> of becoming aware of a breach. Non-compliance carries penalties of up to 2% of annual gross revenue or ₦10 million, whichever is higher.</p>
       </div>
 
-      <div class="section-rule"><span class="section-rule-label">// Inside the Toolkit</span><span class="section-rule-line"></span></div>
+      <div class="section-rule"><span class="section-rule-label">Inside the Toolkit</span><span class="section-rule-line"></span></div>
 
       <p>This toolkit translates the Lagos State Cybersecurity Guidelines into five working Excel templates that any business can open, fill in, and act on — starting today, with the tools already on hand. No enterprise contract. No dedicated security team. No budget beyond what you already spend.</p>
 

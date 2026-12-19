@@ -63,14 +63,15 @@
 
   <style>
     :root {
-      --bg: #07111d;
-      --bg-elevated: #0c1b2e;
-      --bg-card: rgba(16, 36, 61, 0.55);
-      --border: rgba(201, 162, 77, 0.2);
-      --border-subtle: rgba(255, 255, 255, 0.08);
-      --text: #eef2f6;
-      --text-muted: #9fb0c4;
-      --gold: #d4af5a;
+      --bg: #FAF9F6;
+      --bg-elevated: #F3F1EC;
+      --bg-card: #FFFFFF;
+      --border: rgba(19, 46, 75, 0.22);
+      --border-subtle: #E2E8F0;
+      --text: #0F172A;
+      --text-muted: #475569;
+      --gold: #8A6D3B;
+      --navy-accent: #132E4B;
       --max-w: 1100px;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -88,7 +89,7 @@
       top: 0;
       z-index: 40;
       backdrop-filter: blur(14px);
-      background: rgba(7, 17, 29, 0.85);
+      background: rgba(250, 249, 246, 0.92);
       border-bottom: 1px solid var(--border-subtle);
     }
     .nav-inner {
@@ -103,7 +104,7 @@
     .brand span { color: var(--gold); }
     .nav-links { display: flex; gap: 1.5rem; list-style: none; font-size: 0.88rem; color: var(--text-muted); align-items: center; }
     .nav-links a:hover { color: var(--text); }
-    .nav-cta { border: 1px solid var(--border); color: var(--gold) !important; padding: 0.45rem 0.9rem; border-radius: 6px; }
+    .nav-cta { border: 1px solid var(--border); color: var(--navy-accent) !important; padding: 0.45rem 0.9rem; border-radius: 6px; font-weight: 500; }
     section { padding: 4.5rem 0; border-bottom: 1px solid var(--border-subtle); }
     section:last-of-type { border-bottom: none; }
     .eyebrow {
@@ -125,20 +126,21 @@
     .lead { color: var(--text-muted); font-size: 1.05rem; max-width: 62ch; margin-bottom: 2rem; }
     .actions { display: flex; gap: 0.9rem; flex-wrap: wrap; }
     .btn-primary {
-      background: var(--gold);
-      color: #07111d;
+      background: var(--navy-accent);
+      color: #FFFFFF;
       font-weight: 600;
       padding: 0.8rem 1.35rem;
       border-radius: 6px;
       font-size: 0.9rem;
     }
     .btn-ghost {
+      background: #FFFFFF;
       border: 1px solid var(--border-subtle);
       padding: 0.8rem 1.35rem;
       border-radius: 6px;
       font-size: 0.9rem;
     }
-    .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+    .btn-ghost:hover { border-color: var(--navy-accent); color: var(--navy-accent); }
     .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
     .card {
       background: var(--bg-card);
@@ -194,7 +196,7 @@
   <main>
     <section>
       <div class="container">
-        <div class="eyebrow">// Aegis Intel Limited · Lagos &amp; International</div>
+        <div class="eyebrow">Aegis Intel Limited · Lagos &amp; International</div>
         <h1>Practitioner-led <em>vCISO</em> &amp; cyber risk governance.</h1>
         <p class="lead">
           We help regulated financial institutions, fintechs, and B2B technology companies build audit-ready cybersecurity, data protection, and quantitative risk programmes—led by a four-time banking and payments CISO.
@@ -209,26 +211,26 @@
 
     <section id="practice">
       <div class="container">
-        <div class="eyebrow">// Advisory Services</div>
+        <div class="eyebrow">Advisory Services</div>
         <h2>Built for boards, <em>regulators &amp; engineering teams.</em></h2>
         <div class="grid-2">
           <article class="card">
-            <div class="eyebrow">01 // Fractional CISO</div>
+            <div class="eyebrow">01 · Fractional CISO</div>
             <h3>Virtual CISO &amp; Security Strategy</h3>
             <p>Board and executive risk reporting, security operating model design, budget prioritization, and programme governance for banks, PSPs, and growth-stage technology companies.</p>
           </article>
           <article class="card">
-            <div class="eyebrow">02 // Regulatory Assurance</div>
+            <div class="eyebrow">02 · Regulatory Assurance</div>
             <h3>ISO 27001, PCI-DSS, SOC 2 &amp; NDPA</h3>
             <p>End-to-end readiness for CBN Risk-Based Cybersecurity, Nigeria Data Protection Act (NDPA), ISO/IEC 27001, PCI-DSS, SOC 2 Type II, and GDPR—focused on real controls, not paper compliance.</p>
           </article>
           <article class="card">
-            <div class="eyebrow">03 // Architecture &amp; AppSec</div>
+            <div class="eyebrow">03 · Architecture &amp; AppSec</div>
             <h3>Cloud, DevSecOps &amp; Red Team Governance</h3>
             <p>Secure cloud architecture (Azure &amp; hybrid), application security integration, vulnerability management baselining, and independent VAPT / Red Team remediation oversight.</p>
           </article>
           <article class="card">
-            <div class="eyebrow">04 // Ecosystem Risk</div>
+            <div class="eyebrow">04 · Ecosystem Risk</div>
             <h3>Third-Party &amp; Vendor Risk Management</h3>
             <p>Tiered supplier due diligence, contract security schedules, and continuous vendor posture monitoring tailored to financial and SaaS supply chains.</p>
           </article>
@@ -238,7 +240,7 @@
 
     <section id="quantivis">
       <div class="container">
-        <div class="eyebrow">// Open-Source Risk Quantification</div>
+        <div class="eyebrow">Open-Source Risk Quantification</div>
         <h2>Quantivis: <em>FAIR &amp; Monte Carlo</em> intelligence.</h2>
         <p class="lead">
           Our legacy exposure modeling work has evolved into <strong>Quantivis</strong>—an open-source, 100% client-side Cyber Investment Intelligence tool hosted on GitHub. It enables CISOs and boards to model expected loss, TCO, and Return on Security Investment (ROSI %) without sensitive financial data ever leaving the browser.
@@ -252,7 +254,7 @@
 
     <section id="principal">
       <div class="container">
-        <div class="eyebrow">// Principal Advisor</div>
+        <div class="eyebrow">Principal Advisor</div>
         <div class="principal-box">
           <img src="/David.png" alt="Oluleke (David) Olatunji" />
           <div>
@@ -269,7 +271,7 @@
 
     <section id="contact">
       <div class="container">
-        <div class="eyebrow">// Contact</div>
+        <div class="eyebrow">Contact</div>
         <h2>Start an <em>advisory conversation.</em></h2>
         <p class="lead">
           Reach out directly for vCISO engagements, regulatory readiness, or third-party risk advisory across financial services and B2B technology.
